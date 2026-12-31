@@ -1,6 +1,6 @@
-<img src="./koi-pond.svg" width="100%" alt="My repositories as a koi pond" />
+<a href="https://koi.m4yank.com/"><img src="./koi-pond.webp" width="100%" alt="Animated pixel-art koi pond" /></a>
 
-<sub>Every koi is one of my repositories, colored by language.</sub>
+<sub>Pond recorded from <a href="https://github.com/msk1039/nagomi">Nagomi</a> · Copyright 2026 Mayank Kadam · <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial 1.0.0</a></sub>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=fernando4476&mode=light&v=2026-11-11" />
@@ -22,4 +22,4 @@
 
 <a href="https://github.com/fernando4476">GitHub</a>
 
-<sub>Koi pond · koi are repos · cards made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fernando4476">GitSkins</a></sub>
+<sub>Cards made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fernando4476">GitSkins</a></sub>
