@@ -1,9 +1,6 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fernando4476"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=fernando4476&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=fernando4476&mode=dark&v=2026-11-11" width="100%" alt="Fernando Dominguez's repositories as an aquarium" />
-</picture></a>
+<img src="./koi-pond.svg" width="100%" alt="My repositories as a koi pond" />
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+<sub>Every koi is one of my repositories, colored by language.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=fernando4476&mode=light&v=2026-11-11" />
@@ -25,4 +22,4 @@
 
 <a href="https://github.com/fernando4476">GitHub</a>
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fernando4476">GitSkins</a></sub>
+<sub>Koi pond · koi are repos · cards made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fernando4476">GitSkins</a></sub>
